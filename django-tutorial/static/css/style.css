@@ -3,18 +3,19 @@
     padding: 0;
     box-sizing: border-box;
 }
-body{
-    min-height: 100vh;
+ body{
+    height: 100%;
     display: flex;
     flex-flow: column;
-    font-size: 3rem;
+    font-size: 1.5em;
     background-color:black;
-    color:whitesmoke
+    color:whitesmoke;
+    padding-bottom: 2rem;
 }
 
 nav{
     padding: 1rem;
-    background-color: skyblue;
+    background-color: darkgreen;
     color: white;
     font-size: 2rem
 }
@@ -22,14 +23,18 @@ main{
     flex-grow: 1;
     display: grid;
     place-content:center;  
-}
-h1, p{
-    text-align:center;
+    background-color: black;
 }
 a {
     text-decoration: none;
     color:pink;
 }
+h1,p{
+    text-align: center;
+}
 a:hover{
     opacity: .85;
+}
+article {
+    padding-top: 1em;
 }

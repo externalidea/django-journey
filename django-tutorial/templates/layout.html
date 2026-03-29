@@ -14,9 +14,9 @@
 </head>
 <body>
     <nav>
-        <a href ="/"> home </a>|
-        <a href ="/about">about </a>|
-        <a href ="/list">Posts list </a>
+        <a href ="/"> home   </a>|
+        <a href ="/about">about   </a>|
+        <a href ="{% url 'posts:list' %}">Posts </a>
     </nav>
     <main>
         {% block content %}

@@ -14,10 +14,22 @@
 </head>
 <body>
     <nav>
-        <a href ="/"> home   </a>|
-        <a href ="/about">about   </a>|
-        <a href ="{% url 'posts:list' %}">Posts    </a> |
-        <a href = "{% url 'users:register' %}">Register User</a>
+        <a href ="/">
+            <span role="img" aria-label="Home" title="Home">
+                🏡 </span></a>|
+        <a href ="/about/"> <span role="img" aria-label="About" title="About">
+            😁
+        </span>   </a>|
+        <a href ="{% url 'posts:list' %}">
+            <span role="img" aria-label="Posts" title="Posts">
+                📰</span> </a> |
+        <a href = "{% url 'users:register' %}">
+            <span role ="img" aria-label="User Registration" 
+            title ="User Registration">👤</span> </a>
+        <a href = "{% url 'users:login'%}">
+            <span role ="img" aria-label="User Login" 
+            title ="User Login">🔑</span>
+        </a>
     </nav>
     <main>
         {% block content %}

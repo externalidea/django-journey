@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Planner</title>
+    <style>
+        .row-even { background-color: #f2f2f2; }
+        .row-odd { background-color: #ffffff; }
+        .completed { text-decoration: line-through; color: gray; }
+        .category-block { margin-bottom: 20px; border-left: 5px solid #007bff; padding-left: 10px; }
+    </style>
+</head>
+<body>
+    <h1>My plan for today</h1>
+
+    {% if tasks %}
+        {% for cat in categories %}
+            <div class="category-block">
+                <h2>{{ cat }}</h2>
+                <ol>
+                {% for task in tasks %}
+                    {% if task.category == cat %}
+                        <li class="{% cycle 'row-odd' 'row-even' %}" style="padding: 5px;">
+                            <span class="{% if task.completed %}
+                                    completed{% endif %}">
+                                <strong>[{{ task.time }}]</strong> {{ task.title }}
+                                {% if task.completed %}(done){% endif %}
+                            </span>
+                        </li>
+                    {% endif %}
+                {% endfor %}
+                </ol>
+            </div>
+        {% endfor %}
+    {% else %}
+        <p>No tasks for today</p>
+    {% endif %}
+</body>
+</html>

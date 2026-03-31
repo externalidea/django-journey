@@ -1,0 +1,15 @@
+{% extends 'layout.html' %}
+
+{% block content %}
+<div class="container">
+    <h1>{{ post.title }}</h1>
+    
+    <div class="news-content" style="margin-bottom: 30px;">
+        <p style="font-size: 1.2rem; line-height: 1.6;">{{ post.body }}</p>
+    </div>
+
+    <div class="news-image">
+        <img src="{{ post.img.url }}" class="responsive-img" style="width: 100%; display: block;">
+    </div>
+</div>
+{% endblock %}  

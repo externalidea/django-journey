@@ -1,0 +1,16 @@
+{% extends 'layout.html' %}
+
+{% block header %}
+    Categories
+{% endblock %}
+
+{% block content %}
+    <h1>This is categories page!</h1>
+    <h2>List of categories:</h2>
+    <div>
+        {% for category in categories %}
+            <a href="{% url 'category_news' category.slug %}">{{category.name}}</a>
+            {% endfor %}
+    </div>
+{% endblock %}
+        

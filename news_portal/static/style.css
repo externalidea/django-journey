@@ -1,0 +1,48 @@
+/* Контейнер для текста и картинки на странице новости */
+.container h1 {
+    font-weight: 300;
+    color: #37474f;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #ff9800; /* Оранжевая полоска под заголовком */
+    padding-bottom: 10px;
+}
+
+/* Настройка текста новости */
+.container p {
+    font-size: 1.2rem; 
+    line-height: 1.8; 
+    color: #455a64;
+    margin-bottom: 25px; /* Отступ от картинки */
+    white-space: pre-line; /* Чтобы переносы строк из админки работали */
+}
+
+/* Чтобы картинка не «слипалась» с текстом и не была гигантской */
+.container img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    margin: 20px auto; /* Центрируем и даем отступы */
+}
+
+/* Стили для карточек в списке (news_page.html) */
+.card {
+    transition: all 0.3s ease;
+    border-radius: 10px;
+}
+
+.card:hover {
+    box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+}
+
+.card-title {
+    font-weight: 500 !important;
+}
+
+/* Кнопка назад */
+.btn.blue {
+    margin-top: 20px;
+    border-radius: 20px;
+    text-transform: none;
+}

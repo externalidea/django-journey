@@ -62,12 +62,12 @@ h1.header {
 
 .card-content img {
     display: block;
-    max-width: 300px !important; /* В списке делаем еще меньше для аккуратности */
-    max-height: 200px;           /* Ограничиваем высоту, чтобы карточки были одной высоты */
+    max-width: 300px !important; 
+    max-height: 200px;          
     width: auto;
     height: auto;
-    object-fit: cover;           /* Картинка аккуратно впишется в границы */
-    margin: 1.5em auto !important; /* Центрируем */
+    object-fit: cover;           
+    margin: 1.5em auto !important; 
     border-radius: 8px;
     box-shadow: 0 4px 10px rgba(0,0,0,0.1);
 }

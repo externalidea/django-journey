@@ -1,48 +1,96 @@
-/* Контейнер для текста и картинки на странице новости */
-.container h1 {
+/* Глобальные стили для body */
+body {
+    background-color: #f0f2f5; 
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+.container {
+    padding: 2em 0;
+}
+
+h1.header {
+    font-size: 3em;
     font-weight: 300;
-    color: #37474f;
-    margin-bottom: 30px;
-    border-bottom: 2px solid #ff9800; /* Оранжевая полоска под заголовком */
-    padding-bottom: 10px;
+    margin-bottom: 1.5em;
+    text-transform: uppercase;
+    letter-spacing: 2px;
 }
 
-/* Настройка текста новости */
-.container p {
-    font-size: 1.2rem; 
-    line-height: 1.8; 
-    color: #455a64;
-    margin-bottom: 25px; /* Отступ от картинки */
-    white-space: pre-line; /* Чтобы переносы строк из админки работали */
+/* КАРТОЧКА (news_page.html) */
+.card.blue-grey.darken-1 {
+    background-color: #ffffff !important; 
+    color: #263238 !important;            
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05) !important;
+    margin-bottom: 3em;
+    overflow: hidden;
+    border: 1px solid #e0e0e0;
 }
 
-/* Чтобы картинка не «слипалась» с текстом и не была гигантской */
-.container img {
-    display: block;
-    max-width: 100%;
-    height: auto;
-    border-radius: 8px;
-    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-    margin: 20px auto; /* Центрируем и даем отступы */
-}
-
-/* Стили для карточек в списке (news_page.html) */
-.card {
-    transition: all 0.3s ease;
-    border-radius: 10px;
-}
-
-.card:hover {
-    box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+/* Контент внутри карточки */
+.card-content {
+    padding: 2.5em !important;
 }
 
 .card-title {
-    font-weight: 500 !important;
+    font-size: 1.8em !important;
+    font-weight: 700 !important;
+    color: #1a237e !important;
+    margin-bottom: 1em !important;
 }
 
-/* Кнопка назад */
-.btn.blue {
-    margin-top: 20px;
-    border-radius: 20px;
-    text-transform: none;
+.card-content img, .news-image img {
+    display: block;
+    max-width: 400px;   
+    width: 100%;           
+    height: auto;
+    margin: 2.5em auto;    
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    border: 4px solid #fff;
+}
+
+/* Текст в карточке */
+.card-content p {
+    font-size: 1.15em;
+    color: #546e7a !important;
+    margin-bottom: 1.5em;
+}
+
+.card-content img {
+    display: block;
+    max-width: 300px !important; /* В списке делаем еще меньше для аккуратности */
+    max-height: 200px;           /* Ограничиваем высоту, чтобы карточки были одной высоты */
+    width: auto;
+    height: auto;
+    object-fit: cover;           /* Картинка аккуратно впишется в границы */
+    margin: 1.5em auto !important; /* Центрируем */
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.news-image img {
+    display: block;
+    max-width: 600px !important; 
+    width: 100%;
+    height: auto;
+    margin: 2em auto;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.card-action {
+    padding: 2em !important; 
+    background-color: #f9f9f9 !important;
+    border-top: 1px solid #eee !important;
+    margin-top: 1em;
+}
+
+.card-action a {
+    font-size: 1.1em;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #ff9800 !important; /* Твой оранжевый акцент */
 }

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+    <title>{% block header %}Movie Portal{% endblock %}</title>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="container">
+                <a href="{% url 'movie_list' %}" class="logo">MovieDB</a>
+                <ul class="nav-links">
+                    <li><a href="{% url 'movie_list' %}">Home</a></li>
+                    <li><a href="{% url 'movie_add' %}">Add Movie</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            {% block content %}
+            {% endblock %}
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Django Movie Project</p>
+            <a href="{% url 'movie_list' %}">Back to Home</a>
+        </div>
+    </footer>
+
+</body>
+</html>

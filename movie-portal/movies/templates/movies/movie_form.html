@@ -1,0 +1,20 @@
+{% extends 'layout.html' %}
+
+{% block content %}
+<div class="container">
+    <h2>{{ action }}</h2> <div class="card-panel">
+        <form method="POST" enctype="multipart/form-data">
+            {% csrf_token %}
+            
+            {{ form.as_p }}
+            
+            <div style="margin-top: 2em;">
+                <button type="submit" class="btn waves-effect waves-light green">
+                    Save Movie
+                </button>
+                <a href="{% url 'movie_list' %}" class="btn-flat">Cancel</a>
+            </div>
+        </form>
+    </div>
+</div>
+{% endblock %}

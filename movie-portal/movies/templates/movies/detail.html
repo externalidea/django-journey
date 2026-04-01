@@ -1,0 +1,43 @@
+{% extends 'layout.html' %}
+
+{% block content %}
+<div class="container">
+    <div class="row">
+        <div class="col s12 m10 offset-m1">
+            <h1>{{ movie.title }}</h1>
+            
+            <div class="movie-details" style="display: flex; gap: 2em; margin-bottom: 2em;">
+                <img src="{{ movie.poster.url }}" alt="{{ movie.title }}" 
+                     style="max-width: 300px; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.2);">
+                
+                <div>
+                    <p><strong>Release Date:</strong> {{ movie.release_date }}</p>
+                    <p><strong>Country:</strong> {{ movie.country }}</p>
+                    <p><strong>Rating:</strong> 
+                        <span class="orange-text" style="font-weight: bold;">{{ movie.rating }} / 5</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="description">
+                <h5>Description</h5>
+                <p style="font-size: 1.2em; line-height: 1.8; white-space: pre-line;">
+                    {{ movie.description }}
+                </p>
+            </div>
+
+            <div style="margin-top: 3em; padding-top: 1em; border-top: 1px solid #ddd;">
+                <a href="{% url 'movie_edit' movie.pk %}" class="btn blue">Edit Info</a>
+                
+                <a href="{% url 'movie_delete' movie.pk %}" 
+                   class="btn red" 
+                   onclick="return confirm('Are you sure you want to delete this movie?')">
+                   Delete Movie
+                </a>
+                
+                <a href="{% url 'movie_list' %}" class="btn-flat right">Back to Library</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
